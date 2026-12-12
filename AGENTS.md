@@ -85,3 +85,7 @@ Read `PROJECT_BRIEF.md` before making product or UX decisions.
 - Prefer incremental milestones over large rollouts.
 - Do not add features that are outside the current task.
 - Bump the app marketing version when shipping substantial user-visible changes.
+
+## Production dependency alerts
+
+Birthday’s daily shield alert discovers public Python distributions from the deployed backend virtual environment, including transitive dependencies. Keep backend dependencies in the normal deployment requirements. If the package manager, deployed environment path, runtime location or private package set changes, update the corresponding check in the private birthday-server project and run its notification-free production check before closing the change.
